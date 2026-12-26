@@ -631,11 +631,7 @@ export function AuthPage({ setPage }) {
         </form>
 
         {/* Hint */}
-        <div style={{ textAlign: 'center', marginTop: '1.5rem', padding: '0.75rem', background: 'rgba(220,38,38,0.05)', border: '1px solid rgba(220,38,38,0.1)', borderRadius: 8 }}>
-          <div style={{ fontFamily: 'var(--fu)', fontSize: '0.72rem', color: 'var(--t3)', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '0.4rem' }}>Demo Credentials</div>
-          <div style={{ fontFamily: 'monospace', fontSize: '0.8rem', color: 'var(--nc)' }}>admin@sktechverse.com</div>
-          <div style={{ fontFamily: 'monospace', fontSize: '0.8rem', color: 'var(--nc)' }}>Admin@123</div>
-        </div>
+        
 
         {/* Back to site */}
         <div style={{ textAlign: 'center', marginTop: '1.25rem' }}>

@@ -5,29 +5,29 @@
 
 /* ─── CSS VARIABLES ─── */
 :root {
-  --neon-blue:    #A855F7;
-  --neon-purple:  #9333EA;
-  --neon-cyan:    #C084FC;
-  --neon-pink:    #D946EF;
-  --neon-green:   #34D399;
-  --bg-dark:      #060309;
-  --bg-card:      #120A1F;
-  --bg-card-h:    #1B1030;
-  --border:       #2A1B45;
-  --border-h:     rgba(168,85,247,0.45);
-  --text-1:       #FFFFFF;
-  --text-2:       #A9A0BC;
-  --text-3:       #6E6480;
+  --neon-blue:    #6D28D9;
+  --neon-purple:  #5B21B6;
+  --neon-cyan:    #7C3AED;
+  --neon-pink:    #9333EA;
+  --neon-green:   #15803D;
+  --bg-dark:      #FFFFFF;
+  --bg-card:      #FFFFFF;
+  --bg-card-h:    #FAF9FD;
+  --border:       #E7E4EF;
+  --border-h:     rgba(109,40,217,0.55);
+  --text-1:       #0B0911;
+  --text-2:       #4F4B5C;
+  --text-3:       #716C7F;
   --font-display: 'Clash Display', sans-serif;
   --font-body:    'General Sans', sans-serif;
   --font-ui:      'General Sans', sans-serif;
   /* RGB triplets so every rgba(...) in this file re-themes automatically */
-  --nb-rgb:  168,85,247;
-  --np-rgb:  147,51,234;
-  --nc-rgb:  192,132,252;
-  --bgd-rgb: 6,3,9;
-  --navy:    #060309;
-  --navy-2:  #120A1F;
+  --nb-rgb:  109,40,217;
+  --np-rgb:  91,33,182;
+  --nc-rgb:  124,58,237;
+  --bgd-rgb: 255,255,255;
+  --navy:    #0B0911;
+  --navy-2:  #17131F;
 
   /* ─── Short-name aliases ───
      Some pages (ProjectsAIPricingTest.jsx, AuthPage) reference the
@@ -45,7 +45,7 @@
   --nb:     var(--neon-blue);
   --nc:     var(--neon-cyan);
   --npi:    var(--neon-purple);
-  --na:     #C084FC; /* accent, e.g. star ratings */
+  --na:     #6D28D9; /* accent, e.g. star ratings */
 }
 
 /* ─── BASE ─── */
@@ -75,22 +75,22 @@ body {
   position: relative;
 }
 body.light {
-  --bg-dark:   #060309;
-  --bg-card:   #120A1F;
-  --bg-card-h: #1B1030;
-  --border:    #2A1B45;
-  --border-h:  rgba(168,85,247,0.45);
-  --text-1:    #FFFFFF;
-  --text-2:    #A9A0BC;
-  --text-3:    #6E6480;
-  --neon-blue:   #A855F7;
-  --neon-purple: #9333EA;
-  --neon-cyan:   #C084FC;
-  --neon-pink:   #D946EF;
-  --nb-rgb:  168,85,247;
-  --np-rgb:  147,51,234;
-  --nc-rgb:  192,132,252;
-  --bgd-rgb: 6,3,9;
+  --bg-dark:   #FFFFFF;
+  --bg-card:   #FFFFFF;
+  --bg-card-h: #FAF9FD;
+  --border:    #E7E4EF;
+  --border-h:  rgba(109,40,217,0.55);
+  --text-1:    #0B0911;
+  --text-2:    #4F4B5C;
+  --text-3:    #716C7F;
+  --neon-blue:   #6D28D9;
+  --neon-purple: #5B21B6;
+  --neon-cyan:   #7C3AED;
+  --neon-pink:   #9333EA;
+  --nb-rgb:  109,40,217;
+  --np-rgb:  91,33,182;
+  --nc-rgb:  124,58,237;
+  --bgd-rgb: 255,255,255;
 }
 
 /* ─── SCROLLBAR ─── */
@@ -1122,3 +1122,29 @@ body.light .footer { background:rgba(220,228,255,0.97); }
   .section { padding:4rem 1.25rem; }
   .services-grid { grid-template-columns:1fr; }
 }
+/* ═══════════ LIGHT THEME: white, ink and violet ═══════════ */
+html { color-scheme:light; }
+.navbar, .navbar.scrolled { background:rgba(255,255,255,0.95); border-bottom:1px solid var(--border); }
+.nav-logo-img { height:38px; width:auto; }
+.btn-primary { background:#6D28D9; color:#fff; border-radius:999px; }
+.btn-primary:hover { background:#5B21B6; }
+.btn-outline { border-radius:999px; color:#0B0911; border-color:#0B0911; }
+.hero { background:radial-gradient(circle at 100% 0, #EDE7FB 0 260px, transparent 261px), radial-gradient(#ddd8ea 1px, transparent 1px) 0 0/22px 22px, #fff; }
+.hero-bg { display:none; }
+.hero-title, .hero-tagline { color:#0B0911; }
+.growth-card { background:#0B0911; color:#fff; border-radius:28px; box-shadow:14px 14px 0 #6D28D9;
+  --text-1:#fff; --text-2:#c9c4d8; --text-3:#9c96ad; --t1:#fff; --t2:#c9c4d8; --t3:#9c96ad; --border:#2d2740; --bg-card:#17131F; --card:#17131F; }
+.growth-float-badge { background:#fff; color:#0B0911; border:1.5px solid #0B0911; }
+.stats-box, .stats-strip, .feature-strip-inner, .process-step-inner, .stat-box-item, .trust-badge-item { border-radius:24px; }
+.process-step-inner { border:1px solid var(--border); background:#fff; padding:1.5rem 1rem; }
+.process-circle { background:#6D28D9; color:#fff; }
+.glass-card, .project-card, .blog-card, .pricing-card, .test-card, .ai-card, .tech-card { border-radius:24px; }
+.glass-card:hover, .blog-card:hover, .ai-card:hover, .tech-card:hover, .process-step-inner:hover { border-color:#0B0911; box-shadow:7px 7px 0 #6D28D9; }
+.section-title::after { content:''; display:block; width:56px; height:8px; border-radius:99px; background:#6D28D9; margin-top:0.7rem; }
+.text-center .section-title::after { margin-inline:auto; }
+.navy-band, .cta-navy-banner, .footer { background:#0B0911; color:#fff;
+  --text-1:#fff; --text-2:#c9c4d8; --text-3:#9c96ad; --t1:#fff; --t2:#c9c4d8; --t3:#9c96ad; --border:#2d2740; --bg-card:#17131F; --card:#17131F; --bg-card-h:#201a2c; }
+.cta-navy-banner { background:radial-gradient(circle at 100% 0, transparent 90px, #6D28D9 91px 122px, transparent 123px), #0B0911; }
+.navy-band .section-title, .navy-band .section-sub, .cta-navy-title { color:#fff; }
+.social-rail { display:none; }
+.navy-band .section-title span, .cta-navy-title span, .gold-text, .footer .gold-text { color:#A78BFA; -webkit-text-fill-color:#A78BFA; background:none; }

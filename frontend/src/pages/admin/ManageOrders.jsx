@@ -199,7 +199,7 @@ export default function ManageOrders() {
             {err ? <div className="err-box">⚠️ {err}</div> : null}
 
             {/* Read-only client / project info exactly as the customer submitted it */}
-            <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid var(--bdr)', borderRadius: 10, padding: '1rem 1.2rem', marginBottom: '1.5rem', fontSize: '0.85rem' }}>
+            <div style={{ background: 'rgba(11,9,17,0.03)', border: '1px solid var(--bdr)', borderRadius: 10, padding: '1rem 1.2rem', marginBottom: '1.5rem', fontSize: '0.85rem' }}>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.6rem 1.5rem', marginBottom: '0.8rem' }}>
                 <div><span style={{ color: 'var(--t3)' }}>Client: </span><span style={{ color: 'var(--t1)', fontWeight: 600 }}>{selected.clientName}</span></div>
                 <div><span style={{ color: 'var(--t3)' }}>Email: </span><span style={{ color: 'var(--t1)' }}>{selected.clientEmail}</span></div>

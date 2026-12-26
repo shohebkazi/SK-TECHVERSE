@@ -322,7 +322,7 @@ export default function ManageProjects() {
                   accept="image/*"
                   multiple
                   onChange={(e) => setNewFiles(Array.from(e.target.files))}
-                  style={{ width: '100%', background: 'rgba(255,255,255,0.04)', border: '1px solid var(--bdr)', borderRadius: 8, padding: '0.65rem 1rem', color: 'var(--t2)', fontSize: '0.82rem', fontFamily: 'var(--fb)' }}
+                  style={{ width: '100%', background: 'rgba(11,9,17,0.04)', border: '1px solid var(--bdr)', borderRadius: 8, padding: '0.65rem 1rem', color: 'var(--t2)', fontSize: '0.82rem', fontFamily: 'var(--fb)' }}
                 />
                 {newFiles.length > 0 && (
                   <p style={{ fontSize: '0.78rem', color: 'var(--ng)', marginTop: '0.4rem' }}>

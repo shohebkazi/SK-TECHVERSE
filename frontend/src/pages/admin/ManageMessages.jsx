@@ -159,7 +159,7 @@ export default function ManageMessages() {
               {selected.phone && <div><span style={{ color: 'var(--t3)' }}>Phone: </span><span style={{ color: 'var(--t1)' }}>{selected.phone}</span></div>}
             </div>
 
-            <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid var(--bdr)', borderRadius: 10, padding: '1.1rem 1.3rem', marginBottom: '1.5rem', color: 'var(--t2)', lineHeight: 1.7, whiteSpace: 'pre-line', fontSize: '0.9rem' }}>
+            <div style={{ background: 'rgba(11,9,17,0.03)', border: '1px solid var(--bdr)', borderRadius: 10, padding: '1.1rem 1.3rem', marginBottom: '1.5rem', color: 'var(--t2)', lineHeight: 1.7, whiteSpace: 'pre-line', fontSize: '0.9rem' }}>
               {selected.message}
             </div>
 

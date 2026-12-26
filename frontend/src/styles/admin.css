@@ -7,14 +7,14 @@
 /* ---- Theme variables (agar App.jsx / index.css mein already
    defined hain to yeh block skip kar sakte ho, duplicate mat karo) ---- */
 :root {
-  --bg: #060309;
-  --card: #120A1F;
-  --bdr: #2A1B45;
+  --bg: #FFFFFF;
+  --card: #FFFFFF;
+  --bdr: #E7E4EF;
   --bdrh: rgba(168, 85, 247, 0.45);
-  --t1: #FFFFFF;
-  --t2: #A9A0BC;
+  --t1: #0B0911;
+  --t2: #4F4B5C;
   --t3: #6E6480;
-  --nb: #A855F7;      /* brand accent — violet */
+  --nb: #6D28D9;      /* brand accent — violet */
   --ng: #22C55E;      /* accent green — success */
   --nr: #EF4444;       /* accent red — error/danger */
   --ny: #F59E0B;       /* accent amber — pending/warning */
@@ -51,7 +51,7 @@
 .fs,
 .fta {
   width: 100%;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(11,9,17,0.04);
   border: 1px solid var(--bdr);
   border-radius: 8px;
   padding: 0.7rem 1rem;
@@ -72,7 +72,7 @@
 .fs:focus,
 .fta:focus {
   border-color: var(--nb);
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(11,9,17,0.06);
 }
 
 .fta {
@@ -150,7 +150,7 @@
 }
 
 .adm-tbl tbody tr:hover {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(11,9,17,0.03);
 }
 
 /* ---- Badges ---- */
@@ -180,7 +180,7 @@
 
 /* ---- Select input (matches .fi look) ---- */
 .fsel {
-  width: 100%; background: rgba(255,255,255,0.03); border: 1px solid var(--bdr);
+  width: 100%; background: rgba(11,9,17,0.03); border: 1px solid var(--bdr);
   color: var(--t1); padding: 0.65rem 0.9rem; border-radius: 8px; font-family: var(--fu);
   font-size: 0.85rem; outline: none; transition: border-color 0.2s;
 }

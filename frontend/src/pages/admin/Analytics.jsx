@@ -10,13 +10,13 @@ function fmtDate(d) {
 
 const STAT_CARDS = [
   ['projects',      '📦', 'Total Projects',   'var(--nb)'],
-  ['orders',        '🛒', 'Total Orders',     '#a855f7'],
+  ['orders',        '🛒', 'Total Orders',     '#6D28D9'],
   ['pendingOrders', '⏳', 'Pending Orders',   'var(--ny)'],
   ['contacts',      '✉️', 'Total Messages',   'var(--nb)'],
   ['newContacts',   '🔔', 'New Messages',     'var(--nr)'],
   ['users',         '👥', 'Registered Users', 'var(--ng)'],
   ['services',      '⚡', 'Active Services',  'var(--ny)'],
-  ['blogs',         '📝', 'Published Blogs',  '#a855f7'],
+  ['blogs',         '📝', 'Published Blogs',  '#6D28D9'],
   ['testimonials',  '⭐', 'Testimonials',     'var(--ng)'],
 ];
 

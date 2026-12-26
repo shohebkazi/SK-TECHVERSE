@@ -128,7 +128,7 @@ function DashboardHome({ setTab }) {
           <h3 style={{ fontFamily:'var(--font-display)', fontSize:'1rem', fontWeight:700, marginBottom:'1.25rem' }}>Quick Actions</h3>
           {[['➕ Add New Project','projects'],['📝 Write Blog Post','blog'],['⚡ Add Service','services'],['👥 Manage Clients','clients'],['📈 View Analytics','analytics'],['⚙️ Settings','settings']].map(([label, tab]) => (
             <div key={label} onClick={() => setTab(tab)}
-              style={{ padding:'0.75rem 1rem', marginBottom:'0.5rem', background:'rgba(255,255,255,0.03)', border:'1px solid var(--border)', borderRadius:8, cursor:'pointer', fontSize:'0.88rem', fontFamily:'var(--font-ui)', transition:'all 0.2s', display:'flex', alignItems:'center', justifyContent:'space-between' }}
+              style={{ padding:'0.75rem 1rem', marginBottom:'0.5rem', background:'rgba(11,9,17,0.03)', border:'1px solid var(--border)', borderRadius:8, cursor:'pointer', fontSize:'0.88rem', fontFamily:'var(--font-ui)', transition:'all 0.2s', display:'flex', alignItems:'center', justifyContent:'space-between' }}
               onMouseEnter={e => { e.currentTarget.style.borderColor='rgba(var(--nb-rgb),0.3)'; e.currentTarget.style.color='var(--neon-blue)'; }}
               onMouseLeave={e => { e.currentTarget.style.borderColor='var(--border)'; e.currentTarget.style.color='var(--text-2)'; }}
             >
