@@ -1,0 +1,20 @@
+.cs { position:absolute; right:1.5rem; top:8rem; width:min(50%,560px); height:440px; }
+.cs-editor { position:absolute; inset:0 2.5rem auto 0; background:rgba(8,18,48,0.95); border:1px solid #23408f; border-radius:16px; box-shadow:0 0 60px rgba(47,123,255,0.3); overflow:hidden; }
+.cs-bar { display:flex; align-items:center; gap:6px; padding:0.7rem 1rem; border-bottom:1px solid #172754; color:#7f90b5; font-size:0.8rem; }
+.cs-bar i { width:10px; height:10px; border-radius:50%; background:#2b4380; } .cs-bar span { margin-left:0.6rem; }
+.cs ol { padding:1rem 1rem 1.2rem 2.6rem; font:0.82rem/2 ui-monospace,Consolas,monospace; color:#dbe6ff; min-height:220px; }
+.cs li::marker { color:#4a5a85; } .cs li { white-space:pre; }
+.cs .str { color:#6ee7b7; } .cs .key { color:#c4a5ff; } .cs .tag { color:#6ea8ff; } .cs .com { color:#687697; }
+.cs u { display:inline-block; width:7px; height:1.1em; background:#6ea8ff; vertical-align:-0.2em; animation:cs-blink 1s steps(1) infinite; }
+.cs-site { position:absolute; right:0; bottom:0; width:66%; min-height:210px; background:#fff; color:#0a1230; border-radius:14px; padding:0.9rem 1rem; box-shadow:0 24px 60px rgba(0,0,0,0.55); }
+.cs-site, .cs-site > * { opacity:0; transform:translateY(12px); transition:opacity 0.5s, transform 0.5s; }
+.cs-site.on, .cs-site > .on { opacity:1; transform:none; }
+.cs-nav { display:flex; align-items:center; gap:6px; font-size:0.7rem; } .cs-nav b { margin-right:auto; }
+.cs-nav em { width:22px; height:5px; border-radius:9px; background:#d5ddf0; }
+.cs h4 { font:800 1.35rem var(--font-display); margin:1rem 0 0.6rem; }
+.cs-btn { display:inline-block; background:#2F7BFF; color:#fff; border-radius:99px; padding:0.3rem 0.9rem; font-size:0.7rem; font-weight:700; }
+.cs-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:0.8rem; }
+.cs-cards span { background:#eaf1ff; border-radius:8px; padding:0.8rem 0; text-align:center; font-size:0.72rem; font-weight:700; color:#1649b8; }
+.cs-live { position:absolute; top:-12px; right:12px; background:#16a34a; color:#fff; border-radius:99px; padding:0.15rem 0.7rem; font-size:0.72rem; font-weight:700; }
+@keyframes cs-blink { 50% { opacity:0; } }
+@media(max-width:900px){ .cs { position:relative; right:auto; top:auto; width:100%; margin-top:2.5rem; } .cs-editor { right:0; } .cs ol { font-size:0.68rem; } .cs-site { width:80%; } .cs { height:470px; } }

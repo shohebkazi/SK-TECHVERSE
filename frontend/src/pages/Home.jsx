@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import CodeStudio from '../components/CodeStudio';
 import { FiArrowRight, FiCpu, FiCode, FiBox, FiPenTool, FiZap } from 'react-icons/fi';
 import { resolveImageUrl } from '../utils/image';
 const API = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
@@ -14,16 +15,7 @@ const SERVE = [
 const STEPS = [['Discover','Understand your needs'],['Define','Plan the strategy'],['Design','Craft the experience'],['Develop','Bring ideas to life'],['Deliver','Launch and support']];
 const STATS = [['150+','Projects delivered'],['80+','Happy clients'],['3+','Years of innovation']];
 
-// Original line art for the hero and about panels.
-const Prism = () => (
-  <svg className="nx-prism" viewBox="0 0 500 420" aria-hidden="true">
-    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#6ea8ff"/><stop offset="0.5" stopColor="#1649b8"/><stop offset="1" stopColor="#050b1c"/></linearGradient></defs>
-    <circle cx="300" cy="200" r="170" fill="none" stroke="#1d5cff" strokeOpacity="0.35" />
-    <path d="M250 30 460 370H40Z M250 150 150 310h200Z" fill="url(#g1)" fillRule="evenodd" stroke="#8dbbff" strokeWidth="1.5"/>
-    <path d="M250 30 250 150 150 310 40 370Z" fill="#0a1a44" fillOpacity="0.7" stroke="#4f8dff"/>
-    <path d="M350 310 460 370" stroke="#cfe0ff" strokeWidth="2"/>
-  </svg>
-);
+// Original line art for the about panel.
 const Tower = () => (
   <svg className="nx-tower" viewBox="0 0 500 320" aria-hidden="true">
     <path d="M60 320V110L270 40v280Z" fill="#0c1f4a"/><path d="M270 40 450 120v200H270Z" fill="#07122e"/>
@@ -53,14 +45,14 @@ export default function HomePage({ setPage }) {
     <div className="nx">
       <section className="nx-hero">
         <div className="nx-wrap">
-          <Prism />
-          <span className="nx-tag">Innovation studio</span>
+          <span className="nx-tag">Software development company</span>
           <h1>Technology,<em>with intention.</em></h1>
           <p>We design, engineer and build digital experiences that move your business forward.</p>
           <div className="nx-actions">
             <button className="nx-btn" onClick={() => setPage('projects')}>Explore our work <FiArrowRight /></button>
             <More to="about">About us</More>
           </div>
+          <CodeStudio />
         </div>
       </section>
 
