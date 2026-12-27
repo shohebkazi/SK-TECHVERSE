@@ -21,8 +21,8 @@ export default function AmbientBackground() {
         // Dark (neon) theme keeps the original vivid blue→purple beam.
         // Light (premium) theme uses royal→cyan and a gentler blend mode,
         // since "screen" washes out against a white page background.
-        topColor={dark ? '#7c3aed' : '#6D28D9'}
-        bottomColor={dark ? '#d946ef' : '#C026D3'}
+        topColor={dark ? '#1D5CFF' : '#1649B8'}
+        bottomColor={dark ? '#38BDF8' : '#1D5CFF'}
         intensity={dark ? 0.9 : 0.65}
         rotationSpeed={0.12}
         glowAmount={0.0035}

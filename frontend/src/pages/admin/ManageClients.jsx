@@ -89,7 +89,7 @@ export default function ManageClients() {
               {filtered.map((u) => (
                 <tr key={u._id}>
                   <td style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-                    <div style={{ width: 30, height: 30, borderRadius: '50%', background: 'linear-gradient(135deg,var(--nb),#6D28D9)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 700, color: '#fff', flexShrink: 0 }}>
+                    <div style={{ width: 30, height: 30, borderRadius: '50%', background: 'linear-gradient(135deg,var(--nb),#2F7BFF)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: 700, color: '#fff', flexShrink: 0 }}>
                       {u.name?.[0]?.toUpperCase() || '?'}
                     </div>
                     <span style={{ fontWeight: 600, color: 'var(--t1)' }}>{u.name}</span>

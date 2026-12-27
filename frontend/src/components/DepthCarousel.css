@@ -20,7 +20,7 @@
 }
 
 .depth-carousel:focus-visible {
-  outline: 2px solid rgba(168, 85, 247, 0.5);
+  outline: 2px solid rgba(47,123,255, 0.5);
   outline-offset: 4px;
   border-radius: 12px;
 }
@@ -41,7 +41,7 @@
   box-shadow:
     0 30px 60px -20px rgba(0, 0, 0, 0.65),
     0 8px 20px -10px rgba(0, 0, 0, 0.5),
-    0 0 0 1px rgba(168, 85, 247, 0.08);
+    0 0 0 1px rgba(47,123,255, 0.08);
   will-change: transform, opacity, filter;
   cursor: pointer;
   transform: translate(-50%, -50%);
@@ -71,7 +71,7 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  background: linear-gradient(180deg, rgba(6,3,9,0.05) 0%, rgba(6,3,9,0.55) 55%, rgba(6,3,9,0.95) 100%);
+  background: linear-gradient(180deg, rgba(3,8,23,0.05) 0%, rgba(3,8,23,0.55) 55%, rgba(3,8,23,0.95) 100%);
   pointer-events: none;
 }
 .depth-carousel__badge {
@@ -96,7 +96,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  background: linear-gradient(135deg, #A855F7, #9333EA);
+  background: linear-gradient(135deg, #2F7BFF, #1D5CFF);
   color: #fff;
   font-family: 'General Sans', sans-serif;
   font-weight: 700;
@@ -105,12 +105,12 @@
   letter-spacing: 0.05em;
   padding: 0.4rem 0.8rem;
   border-radius: 100px;
-  box-shadow: 0 8px 20px rgba(168,85,247,0.45);
+  box-shadow: 0 8px 20px rgba(47,123,255,0.45);
 }
 .depth-carousel__body { padding: 1.5rem; pointer-events: auto; }
 .depth-carousel__kicker {
   font-family: 'General Sans', sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; color: #C084FC; margin-bottom: 0.45rem;
+  text-transform: uppercase; color: #6EA8FF; margin-bottom: 0.45rem;
 }
 .depth-carousel__title {
   font-family: 'Clash Display', sans-serif; font-weight: 800; font-size: 1.35rem; color: #fff;
@@ -123,7 +123,7 @@
 .depth-carousel__tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
 .depth-carousel__tag {
   font-size: 0.62rem; font-weight: 600; color: rgba(255,255,255,0.75);
-  background: rgba(255,255,255,0.08); border: 1px solid rgba(168,85,247,0.25);
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(47,123,255,0.25);
   border-radius: 100px; padding: 0.25rem 0.6rem;
 }
 .depth-carousel__cta-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
@@ -133,7 +133,7 @@
   text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer;
 }
 .depth-carousel__live {
-  font-family: 'General Sans', sans-serif; font-weight: 700; font-size: 0.76rem; color: #C084FC;
+  font-family: 'General Sans', sans-serif; font-weight: 700; font-size: 0.76rem; color: #6EA8FF;
   text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em;
 }
 .depth-carousel__live:hover { text-decoration: underline; }
@@ -157,8 +157,8 @@
 }
 
 .depth-carousel__arrow:hover {
-  background: rgba(168, 85, 247, 0.35);
-  border-color: rgba(168, 85, 247, 0.6);
+  background: rgba(47,123,255, 0.35);
+  border-color: rgba(47,123,255, 0.6);
 }
 
 .depth-carousel__arrow:active {
@@ -195,7 +195,7 @@
 
 .depth-carousel__dot.is-active {
   width: 20px;
-  background: linear-gradient(135deg, #A855F7, #9333EA);
+  background: linear-gradient(135deg, #2F7BFF, #1D5CFF);
 }
 
 @media (max-width: 640px) {

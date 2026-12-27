@@ -10,8 +10,8 @@ function placeholderThumb(title = '') {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#7c3aed"/>
-        <stop offset="100%" stop-color="#d946ef"/>
+        <stop offset="0%" stop-color="#1D5CFF"/>
+        <stop offset="100%" stop-color="#38BDF8"/>
       </linearGradient>
     </defs>
     <rect width="800" height="600" fill="url(#g)"/>

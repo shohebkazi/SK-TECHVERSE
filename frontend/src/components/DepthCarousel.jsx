@@ -364,7 +364,7 @@ const DepthCarousel = ({
             ref={el => (cardRefs.current[i] = el)}
             style={{
               width: cardWidth, height: cardHeight, borderRadius: radius,
-              ...(item.ribbon ? { boxShadow: '0 0 0 2px rgba(168,85,247,0.55), 0 30px 70px -18px rgba(168,85,247,0.45)' } : {})
+              ...(item.ribbon ? { boxShadow: '0 0 0 2px rgba(47,123,255,0.55), 0 30px 70px -18px rgba(47,123,255,0.45)' } : {})
             }}
             aria-roledescription="slide"
             aria-label={`${i + 1} of ${count}`}

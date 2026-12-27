@@ -18,9 +18,7 @@ export default function Footer({ setPage }) {
         {/* Brand */}
         <div>
           <div className="footer-brand" style={{ display:'flex', alignItems:'center', gap:'0.6rem' }}>
-            <img src="/assets/logo-mark.png" alt="SK TECHVERSE" style={{ height:32, width:'auto' }} />
-            <span style={{ color:'var(--neon-blue)' }}>SK </span>
-            <span style={{ color:'var(--neon-purple)' }}>TECHVERSE</span>
+            <span className="nx-logo"><em>SK</em>.TECHVERSE</span>
           </div>
           <p className="footer-desc">
             Building smart digital solutions with cutting-edge AI, web, and mobile technologies.
@@ -59,7 +57,7 @@ export default function Footer({ setPage }) {
         <div>
           <div className="footer-heading">Contact</div>
           <ul className="footer-links footer-links-icon">
-            <li><a href="mailto:skteckverse@gmail.com"><FiMail /> skteckverse@gmail.com</a></li>
+            <li><a href="mailto:sktechverse@gmail.com"><FiMail /> sktechverse@gmail.com</a></li>
             <li><a href="tel:+917410721438"><FiPhone /> +91-7410721438</a></li>
             <li><a href="https://wa.me/917410721438" target="_blank" rel="noopener noreferrer"><FaWhatsapp /> WhatsApp (24/7)</a></li>
             <li><a href="https://sktechverse.com" target="_blank" rel="noopener noreferrer"><FiGlobe /> sktechverse.com</a></li>
@@ -69,7 +67,7 @@ export default function Footer({ setPage }) {
       </div>
 
       <div className="footer-bottom">
-        <span>© 2024 SK TECHVERSE. All rights reserved.</span>
+        <span>© 2026 SK TECHVERSE. All rights reserved.</span>
         <span style={grad}>Building Smart Digital Solutions with AI ✦</span>
       </div>
     </footer>

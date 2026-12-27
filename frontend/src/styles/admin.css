@@ -7,14 +7,14 @@
 /* ---- Theme variables (agar App.jsx / index.css mein already
    defined hain to yeh block skip kar sakte ho, duplicate mat karo) ---- */
 :root {
-  --bg: #FFFFFF;
-  --card: #FFFFFF;
-  --bdr: #E7E4EF;
-  --bdrh: rgba(168, 85, 247, 0.45);
-  --t1: #0B0911;
-  --t2: #4F4B5C;
-  --t3: #6E6480;
-  --nb: #6D28D9;      /* brand accent — violet */
+  --bg: #030817;
+  --card: #081230;
+  --bdr: #172754;
+  --bdrh: rgba(47,123,255, 0.45);
+  --t1: #FFFFFF;
+  --t2: #A3B1CF;
+  --t3: #687697;
+  --nb: #2F7BFF;      /* brand accent — violet */
   --ng: #22C55E;      /* accent green — success */
   --nr: #EF4444;       /* accent red — error/danger */
   --ny: #F59E0B;       /* accent amber — pending/warning */
@@ -51,7 +51,7 @@
 .fs,
 .fta {
   width: 100%;
-  background: rgba(11,9,17,0.04);
+  background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--bdr);
   border-radius: 8px;
   padding: 0.7rem 1rem;
@@ -72,7 +72,7 @@
 .fs:focus,
 .fta:focus {
   border-color: var(--nb);
-  background: rgba(11,9,17,0.06);
+  background: rgba(255, 255, 255, 0.06);
 }
 
 .fta {
@@ -99,7 +99,7 @@
 
 /* ---- Buttons ---- */
 .btn-primary {
-  background: linear-gradient(135deg, var(--nb), #7c3aed);
+  background: linear-gradient(135deg, var(--nb), #1D5CFF);
   color: #fff;
   font-family: var(--fu);
   font-weight: 700;
@@ -150,7 +150,7 @@
 }
 
 .adm-tbl tbody tr:hover {
-  background: rgba(11,9,17,0.03);
+  background: rgba(255, 255, 255, 0.03);
 }
 
 /* ---- Badges ---- */
@@ -165,8 +165,8 @@
 .bg-g { background: rgba(34, 197, 94, 0.15); color: var(--ng); }
 .bg-y { background: rgba(245, 158, 11, 0.15); color: var(--ny); }
 .bg-r { background: rgba(239, 68, 68, 0.15); color: var(--nr); }
-.bg-b { background: rgba(168, 85, 247, 0.15); color: var(--nb); }
-.bg-p { background: rgba(168, 85, 247, 0.15); color: #c084fc; }
+.bg-b { background: rgba(47,123,255, 0.15); color: var(--nb); }
+.bg-p { background: rgba(47,123,255, 0.15); color: #6EA8FF; }
 
 /* ---- Filter tabs (used on Orders / Messages etc.) ---- */
 .adm-tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
@@ -176,11 +176,11 @@
   border-radius: 100px; cursor: pointer; transition: all 0.2s;
 }
 .adm-tab:hover { color: var(--t1); border-color: var(--bdrh); }
-.adm-tab.active { color: #fff; background: linear-gradient(135deg, var(--nb), #7c3aed); border-color: transparent; }
+.adm-tab.active { color: #fff; background: linear-gradient(135deg, var(--nb), #1D5CFF); border-color: transparent; }
 
 /* ---- Select input (matches .fi look) ---- */
 .fsel {
-  width: 100%; background: rgba(11,9,17,0.03); border: 1px solid var(--bdr);
+  width: 100%; background: rgba(255,255,255,0.03); border: 1px solid var(--bdr);
   color: var(--t1); padding: 0.65rem 0.9rem; border-radius: 8px; font-family: var(--fu);
   font-size: 0.85rem; outline: none; transition: border-color 0.2s;
 }

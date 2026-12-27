@@ -10,13 +10,13 @@ function fmtDate(d) {
 
 const STAT_CARDS = [
   ['projects',      '📦', 'Total Projects',   'var(--nb)'],
-  ['orders',        '🛒', 'Total Orders',     '#6D28D9'],
+  ['orders',        '🛒', 'Total Orders',     '#2F7BFF'],
   ['pendingOrders', '⏳', 'Pending Orders',   'var(--ny)'],
   ['contacts',      '✉️', 'Total Messages',   'var(--nb)'],
   ['newContacts',   '🔔', 'New Messages',     'var(--nr)'],
   ['users',         '👥', 'Registered Users', 'var(--ng)'],
   ['services',      '⚡', 'Active Services',  'var(--ny)'],
-  ['blogs',         '📝', 'Published Blogs',  '#6D28D9'],
+  ['blogs',         '📝', 'Published Blogs',  '#2F7BFF'],
   ['testimonials',  '⭐', 'Testimonials',     'var(--ng)'],
 ];
 
@@ -59,8 +59,8 @@ export default function Analytics() {
 
       {/* Revenue highlight */}
       <div style={{
-        background: 'linear-gradient(135deg, rgba(62,166,255,0.1), rgba(168,85,247,0.12))',
-        border: '1px solid rgba(168,85,247,0.25)', borderRadius: 16, padding: '1.75rem 2rem', marginBottom: '2rem',
+        background: 'linear-gradient(135deg, rgba(62,166,255,0.1), rgba(47,123,255,0.12))',
+        border: '1px solid rgba(47,123,255,0.25)', borderRadius: 16, padding: '1.75rem 2rem', marginBottom: '2rem',
         display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem',
       }}>
         <div>
