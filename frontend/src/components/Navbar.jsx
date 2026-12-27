@@ -1,3 +1,4 @@
+import '../components/BrandPanel.css';
 import { useState, useEffect } from 'react';
 
 const LINKS = [
@@ -22,7 +23,7 @@ export default function Navbar({ page, setPage }) {
     <>
       <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
         <div className="nav-logo" onClick={() => go('home')}>
-          <span className="nx-logo"><em>SK</em>.TECHVERSE</span>
+          <span className="nx-logo"><img src="/assets/sk-emblem.png" alt="" />SK TECHVERSE</span>
         </div>
 
         <ul className="nav-links">

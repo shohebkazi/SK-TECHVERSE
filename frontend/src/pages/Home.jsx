@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import BrandPanel from '../components/BrandPanel';
 import CodeStudio from '../components/CodeStudio';
 import { FiArrowRight, FiCpu, FiCode, FiBox, FiPenTool, FiZap } from 'react-icons/fi';
 import { resolveImageUrl } from '../utils/image';
@@ -14,15 +15,6 @@ const SERVE = [
 ];
 const STEPS = [['Discover','Understand your needs'],['Define','Plan the strategy'],['Design','Craft the experience'],['Develop','Bring ideas to life'],['Deliver','Launch and support']];
 const STATS = [['150+','Projects delivered'],['80+','Happy clients'],['3+','Years of innovation']];
-
-// Original line art for the about panel.
-const Tower = () => (
-  <svg className="nx-tower" viewBox="0 0 500 320" aria-hidden="true">
-    <path d="M60 320V110L270 40v280Z" fill="#0c1f4a"/><path d="M270 40 450 120v200H270Z" fill="#07122e"/>
-    {[0,1,2,3,4,5].map(i => <path key={i} d={`M60 ${140+i*32} 270 ${80+i*42} 450 ${148+i*30}`} fill="none" stroke="#3d7dff" strokeOpacity="0.55"/>)}
-    <text x="78" y="128" transform="rotate(-18 78 128)" fill="#fff" fontSize="22" fontWeight="700">SK.TECHVERSE</text>
-  </svg>
-);
 
 export default function HomePage({ setPage }) {
   const [projects, setProjects] = useState([]);
@@ -63,7 +55,7 @@ export default function HomePage({ setPage }) {
           <p>SK TECHVERSE is a technology studio building everything from AI-powered products to scalable web platforms.</p>
           <More to="about">Learn more</More>
         </div>
-        <Tower />
+        <BrandPanel />
         <ul className="nx-stats">{STATS.map(([n, l]) => <li key={l}><b>{n}</b><span>{l}</span></li>)}</ul>
       </section>
 

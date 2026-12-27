@@ -1,3 +1,4 @@
+import '../components/BrandPanel.css';
 import { FaXTwitter, FaLinkedinIn, FaInstagram, FaYoutube, FaWhatsapp } from 'react-icons/fa6';
 import { FiMail, FiPhone, FiGlobe, FiMapPin } from 'react-icons/fi';
 
@@ -18,7 +19,7 @@ export default function Footer({ setPage }) {
         {/* Brand */}
         <div>
           <div className="footer-brand" style={{ display:'flex', alignItems:'center', gap:'0.6rem' }}>
-            <span className="nx-logo"><em>SK</em>.TECHVERSE</span>
+            <span className="nx-logo"><img src="/assets/sk-emblem.png" alt="" />SK TECHVERSE</span>
           </div>
           <p className="footer-desc">
             Building smart digital solutions with cutting-edge AI, web, and mobile technologies.
