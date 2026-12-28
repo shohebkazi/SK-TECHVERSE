@@ -1156,3 +1156,12 @@ body.light .footer { background:rgba(220,228,255,0.97); }
 .nx-cta { display:flex; justify-content:space-between; align-items:center; gap:1.5rem; flex-wrap:wrap; border:1px solid #2F7BFF; border-radius:18px; padding:2rem; background:radial-gradient(ellipse at 60% 130%, #1d5cff 0, #081a4d 35%, #050d24 70%); }
 .nx-cta h3 { font:700 1.6rem var(--font-display); }
 @media(max-width:900px){ .nx-about, .nx-work, .nx-process { grid-template-columns:1fr; } .nx-cards { grid-template-columns:1fr 1fr; } .nx-projects { grid-template-columns:1fr; } .nx-prism { opacity:0.3; width:90%; } .nx-process ol { grid-template-columns:1fr; gap:1.8rem; } }
+
+.nx-ticket { display:grid; grid-template-columns:1fr 460px; gap:2rem; align-items:center; }
+.tk-body, .tk-stub { height:100%; display:flex; flex-direction:column; justify-content:center; gap:0.6rem; padding:1.5rem; }
+.tk-body small { letter-spacing:0.2em; color:#6ea8ff; font-weight:700; } .tk-body h3 { font:800 2rem/1.1 var(--font-display); }
+.tk-stub { align-items:center; text-align:center; } .tk-stub img { width:70px; } .tk-stub span { font-size:0.75rem; color:#a3b1cf; }
+@media(max-width:900px){ .nx-ticket { grid-template-columns:minmax(0,1fr); } }
+
+.nx-tech { border-bottom:1px solid #172754; padding:1.8rem 0; text-align:center; color:#a3b1cf; }
+.nx-tech > span { display:block; margin-bottom:1rem; font-size:0.75rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; }

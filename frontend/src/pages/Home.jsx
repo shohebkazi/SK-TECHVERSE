@@ -1,5 +1,8 @@
 import { useState, useEffect } from 'react';
 import BrandPanel from '../components/BrandPanel';
+import LogoLoop from '../components/LogoLoop';
+import { SiReact, SiNodedotjs, SiMongodb, SiExpress, SiTypescript, SiJavascript, SiPython, SiTailwindcss, SiDocker, SiFlutter } from 'react-icons/si';
+import TearTicket from '../components/TearTicket';
 import CodeStudio from '../components/CodeStudio';
 import { FiArrowRight, FiCpu, FiCode, FiBox, FiPenTool, FiZap } from 'react-icons/fi';
 import { resolveImageUrl } from '../utils/image';
@@ -15,6 +18,19 @@ const SERVE = [
 ];
 const STEPS = [['Discover','Understand your needs'],['Define','Plan the strategy'],['Design','Craft the experience'],['Develop','Bring ideas to life'],['Deliver','Launch and support']];
 const STATS = [['150+','Projects delivered'],['80+','Happy clients'],['3+','Years of innovation']];
+
+const TECH = [
+  { node: <SiReact />, title: 'React', hoverColor: '#61dafb' },
+  { node: <SiNodedotjs />, title: 'Node.js', hoverColor: '#83cd29' },
+  { node: <SiMongodb />, title: 'MongoDB', hoverColor: '#47a248' },
+  { node: <SiExpress />, title: 'Express', hoverColor: '#ffffff' },
+  { node: <SiTypescript />, title: 'TypeScript', hoverColor: '#3178c6' },
+  { node: <SiJavascript />, title: 'JavaScript', hoverColor: '#f7df1e' },
+  { node: <SiPython />, title: 'Python', hoverColor: '#6ea8ff' },
+  { node: <SiTailwindcss />, title: 'Tailwind CSS', hoverColor: '#38bdf8' },
+  { node: <SiDocker />, title: 'Docker', hoverColor: '#2496ed' },
+  { node: <SiFlutter />, title: 'Flutter', hoverColor: '#54c5f8' },
+];
 
 export default function HomePage({ setPage }) {
   const [projects, setProjects] = useState([]);
@@ -46,6 +62,11 @@ export default function HomePage({ setPage }) {
           </div>
           <CodeStudio />
         </div>
+      </section>
+
+      <section className="nx-tech">
+        <span>Technologies we build with</span>
+        <LogoLoop logos={TECH} speed={60} logoHeight={34} gap={64} labels="inline" muted={0.35} scaleOnHover ariaLabel="Technologies we build with" />
       </section>
 
       <section className="nx-wrap nx-about">
@@ -84,6 +105,36 @@ export default function HomePage({ setPage }) {
       <section className="nx-wrap nx-process">
         <div><span className="nx-tag">Our approach</span><h2>How we <em>work.</em></h2></div>
         <ol>{STEPS.map(([t, d], i) => <li key={t}><i>0{i + 1}</i><b>{t}</b><span>{d}</span></li>)}</ol>
+      </section>
+
+      <section className="nx-wrap nx-ticket">
+        <div>
+          <span className="nx-tag">Free consultation</span>
+          <h2>Tear the ticket. <em>Start your project.</em></h2>
+          <p>Pull the stub off the ticket to open our contact page and book a free 30-minute AI readiness consultation.</p>
+        </div>
+        <TearTicket
+          width={460}
+          height={250}
+          stubSize={150}
+          background="#0c1a42"
+          color="#ffffff"
+          ariaLabel="Tear off the stub to open the contact page"
+          onTear={() => setPage('contact')}
+          stub={
+            <div className="tk-stub">
+              <img src="/assets/sk-emblem.png" alt="" />
+              <b>Tear here</b>
+              <span>Drag the stub →</span>
+            </div>
+          }
+        >
+          <div className="tk-body">
+            <small>SK TECHVERSE</small>
+            <h3>Admit one idea</h3>
+            <p>Free 30-minute AI readiness consultation</p>
+          </div>
+        </TearTicket>
       </section>
 
       <section className="nx-wrap">

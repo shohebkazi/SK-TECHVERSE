@@ -6,7 +6,7 @@ export default function BrandPanel() {
       <i className="bp-ring" /><i className="bp-ring two" />
       <img src="/assets/sk-emblem.png" alt="SK TECHVERSE logo" />
       <strong>SK <span>TECHVERSE</span></strong>
-      <small>Innovate · Build · Inspire</small>
+      <small>Innovate · Build · Elevate</small>
     </div>
   );
 }
