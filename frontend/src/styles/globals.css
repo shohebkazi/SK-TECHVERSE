@@ -1204,3 +1204,8 @@ body.light .footer { background:rgba(220,228,255,0.97); }
   .nx-cta { text-align:center; justify-content:center; border-radius:24px; padding:1.5rem 1rem; }
   .nx-cta .nx-btn { width:100%; justify-content:center; }
 }
+
+/* public-page defaults for the short form classes (their full styles live in admin.css) */
+:where(.fg) { display:flex; flex-direction:column; gap:0.4rem; margin-bottom:1rem; }
+:where(.fl) { font-size:0.8rem; font-weight:600; color:var(--text-2); }
+:where(.fi, .fs, .fta) { width:100%; box-sizing:border-box; padding:0.75rem 0.9rem; border-radius:10px; border:1px solid var(--border); background:#050d24; color:#fff; font:inherit; }

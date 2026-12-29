@@ -1,4 +1,5 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
+import BuyModal from '../components/BuyModal';
 import Reveal from '../components/Reveal';
 import { resolveImageUrl } from '../utils/image';
 
@@ -28,9 +29,7 @@ export function ProjectDetailPage({ projectId, setPage }) {
   const [related, setRelated]   = useState([]);
   const [activeShot, setActiveShot] = useState(0);
   const [showForm, setShowForm] = useState(false);
-  const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
-  const [sent, setSent] = useState(false);
-  const [busy, setBusy] = useState(false);
+  const closeForm = useCallback(() => setShowForm(false), []);
 
   // Always pull the real, admin-entered project straight from the database —
   // whatever the admin filled in the "Add/Edit Project" form (title, price,
@@ -77,32 +76,6 @@ export function ProjectDetailPage({ projectId, setPage }) {
   const price = project.price || 0;
   const discountPrice = project.discountPrice > 0 && project.discountPrice < price ? project.discountPrice : price;
   const discount = price > 0 && discountPrice < price ? Math.round(((price - discountPrice) / price) * 100) : 0;
-
-  const f = (k) => (e) => setForm((p) => ({ ...p, [k]: e.target.value }));
-
-  const submitBuy = async (e) => {
-    e.preventDefault();
-    setBusy(true);
-    try {
-      await fetch(`${API}/orders`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          clientName: form.name,
-          clientEmail: form.email,
-          clientPhone: form.phone,
-          projectType: project.category,
-          projectTitle: `[BUY] ${project.title}`,
-          description: `Buy request for "${project.title}" (Rs.${discountPrice}). Message: ${form.message}`,
-          budget: `Rs.${discountPrice}`,
-        }),
-      });
-    } catch (err) {
-      // fail silently
-    }
-    setBusy(false);
-    setSent(true);
-  };
 
   return (
     <div className="pg-enter" style={{ paddingTop: '6rem' }}>
@@ -368,60 +341,7 @@ export function ProjectDetailPage({ projectId, setPage }) {
       )}
 
       {showForm && (
-        <div
-          style={{ position: 'fixed', inset: 0, background: 'rgba(10,7,20,0.85)', backdropFilter: 'blur(8px)', zIndex: 2000, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '1.5rem' }}
-          onClick={() => { if (!sent) setShowForm(false); }}
-        >
-          <div className="glass-card" style={{ maxWidth: 460, width: '100%', padding: '2.25rem', position: 'relative' }} onClick={(e) => e.stopPropagation()}>
-            <button
-              onClick={() => setShowForm(false)}
-              style={{ position: 'absolute', top: 16, right: 16, background: 'none', border: 'none', color: 'var(--text-3)', fontSize: '1.2rem', cursor: 'pointer' }}
-            >✕</button>
-
-            {sent ? (
-              <div style={{ textAlign: 'center', padding: '1.5rem 0' }}>
-                <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>🎉</div>
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', fontWeight: 700, marginBottom: '0.5rem' }}>Request Sent!</h3>
-                <p style={{ color: 'var(--text-2)', fontSize: '0.88rem', marginBottom: '1.5rem' }}>
-                  We've received your purchase request for{' '}
-                  <strong style={{ color: 'var(--neon-blue)' }}>{project.title}</strong>. Our team will contact you within 2 hours with payment details.
-                </p>
-                <button className="btn-primary" style={{ border: 'none' }} onClick={() => { setShowForm(false); setSent(false); }}>Close</button>
-              </div>
-            ) : (
-              <div>
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.4rem' }}>
-                  🛒 Buy "{project.title}"
-                </h3>
-                <p style={{ color: 'var(--text-2)', fontSize: '0.82rem', marginBottom: '1.5rem' }}>
-                  Price: <strong style={{ color: 'var(--neon-blue)' }}>₹{discountPrice.toLocaleString('en-IN')}</strong> — fill the form
-                  and we'll reach out with payment & delivery details.
-                </p>
-                <form onSubmit={submitBuy}>
-                  <div className="fg">
-                    <label className="fl">Full Name</label>
-                    <input className="fi" placeholder="Your name" value={form.name} onChange={f('name')} required />
-                  </div>
-                  <div className="fg">
-                    <label className="fl">Email</label>
-                    <input type="email" className="fi" placeholder="your@email.com" value={form.email} onChange={f('email')} required />
-                  </div>
-                  <div className="fg">
-                    <label className="fl">Phone / WhatsApp</label>
-                    <input className="fi" placeholder="+91-XXXXXXXXXX" value={form.phone} onChange={f('phone')} required />
-                  </div>
-                  <div className="fg">
-                    <label className="fl">Message (Optional)</label>
-                    <textarea className="fta" style={{ minHeight: 80 }} placeholder="Any customization needed?" value={form.message} onChange={f('message')} />
-                  </div>
-                  <button type="submit" className="btn-primary" style={{ width: '100%', border: 'none' }} disabled={busy}>
-                    {busy ? '⏳ Submitting...' : `🚀 Confirm — ₹${discountPrice.toLocaleString('en-IN')}`}
-                  </button>
-                </form>
-              </div>
-            )}
-          </div>
-        </div>
+        <BuyModal api={API} project={project} price={discountPrice} onClose={closeForm} />
       )}
 
       <style>{`
