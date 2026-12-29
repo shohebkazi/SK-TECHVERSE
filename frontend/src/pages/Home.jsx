@@ -4,6 +4,7 @@ import LogoLoop from '../components/LogoLoop';
 import { SiReact, SiNodedotjs, SiMongodb, SiExpress, SiTypescript, SiJavascript, SiPython, SiTailwindcss, SiDocker, SiFlutter } from 'react-icons/si';
 import AccordionGallery from '../components/AccordionGallery';
 import FlowingMenu from '../components/FlowingMenu';
+import Showcase from '../components/Showcase';
 import TearTicket from '../components/TearTicket';
 import CodeStudio from '../components/CodeStudio';
 import { FiArrowRight } from 'react-icons/fi';
@@ -71,6 +72,8 @@ export default function HomePage({ setPage }) {
           <CodeStudio />
         </div>
       </section>
+
+      <Showcase setPage={setPage} />
 
       <section className="nx-tech">
         <span>Technologies we build with</span>
