@@ -2,19 +2,27 @@ import { useState, useEffect } from 'react';
 import BrandPanel from '../components/BrandPanel';
 import LogoLoop from '../components/LogoLoop';
 import { SiReact, SiNodedotjs, SiMongodb, SiExpress, SiTypescript, SiJavascript, SiPython, SiTailwindcss, SiDocker, SiFlutter } from 'react-icons/si';
+import AccordionGallery from '../components/AccordionGallery';
+import FlowingMenu from '../components/FlowingMenu';
 import TearTicket from '../components/TearTicket';
 import CodeStudio from '../components/CodeStudio';
-import { FiArrowRight, FiCpu, FiCode, FiBox, FiPenTool, FiZap } from 'react-icons/fi';
+import { FiArrowRight } from 'react-icons/fi';
 import { resolveImageUrl } from '../utils/image';
 const API = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
 const FILE_BASE = API.replace('/api', '');
 
-const SERVE = [
-  [FiCpu, 'AI & Intelligent Solutions', 'Smart, scalable, future-ready.'],
-  [FiCode, 'Website & Web App Development', 'Modern, fast, reliable.'],
-  [FiBox, 'Custom Software Engineering', 'Built for your unique needs.'],
-  [FiPenTool, 'UI/UX & Digital Experiences', 'Design that connects.'],
-  [FiZap, 'Automation & Integrations', 'Work smarter, not harder.'],
+const GALLERY = [
+  ['ai', 'AI Solutions'],
+  ['web', 'Web Development'],
+  ['soft', 'Custom Software'],
+  ['ux', 'UI/UX Design'],
+  ['auto', 'Automation'],
+].map(([file, label]) => ({ image: `/assets/gallery/${file}.svg`, label }));
+const MENU = [
+  { page: 'services', text: 'Services', image: '/assets/gallery/soft.svg' },
+  { page: 'projects', text: 'Projects', image: '/assets/gallery/web.svg' },
+  { page: 'pricing', text: 'Pricing', image: '/assets/gallery/auto.svg' },
+  { page: 'contact', text: 'Contact', marquee: 'Let’s talk', image: '/assets/gallery/ai.svg' },
 ];
 const STEPS = [['Discover','Understand your needs'],['Define','Plan the strategy'],['Design','Craft the experience'],['Develop','Bring ideas to life'],['Deliver','Launch and support']];
 const STATS = [['150+','Projects delivered'],['80+','Happy clients'],['3+','Years of innovation']];
@@ -82,11 +90,12 @@ export default function HomePage({ setPage }) {
 
       <section className="nx-wrap">
         <div className="nx-head"><div><span className="nx-tag">Our services</span><h2>What we <em>do.</em></h2></div><More to="services">View all services</More></div>
-        <div className="nx-cards">
-          {SERVE.map(([Icon, title, text]) => (
-            <button key={title} className="nx-card" onClick={() => setPage('services')}><Icon /><b>{title}</b><span>{text}</span></button>
+        <div className="mo-grid">
+          {GALLERY.map(g => (
+            <button key={g.label} onClick={() => setPage('services')}><img src={g.image} alt="" /><b>{g.label}</b></button>
           ))}
         </div>
+        <AccordionGallery items={GALLERY} height={440} defaultIndex={1} expandRatio={0.46} accentColor="#2F7BFF" overlayColor="#030817" />
       </section>
 
       <section className="nx-wrap nx-work">
@@ -135,6 +144,28 @@ export default function HomePage({ setPage }) {
             <p>Free 30-minute AI readiness consultation</p>
           </div>
         </TearTicket>
+      </section>
+
+      <section className="nx-wrap">
+        <div className="nx-menu">
+          <div className="mo-menu">
+            {MENU.map(m => (
+              <button key={m.page} onClick={() => setPage(m.page)}><b>{m.text}</b><span>Open →</span></button>
+            ))}
+          </div>
+          <FlowingMenu
+            items={MENU}
+            onItemClick={item => setPage(item.page)}
+            ariaLabel="Explore SK TECHVERSE"
+            textColor="#ffffff"
+            bgColor="#030817"
+            marqueeBgColor="#2F7BFF"
+            marqueeTextColor="#ffffff"
+            borderColor="#172754"
+            showIndex
+            showArrow
+          />
+        </div>
       </section>
 
       <section className="nx-wrap">
