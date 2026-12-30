@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sk-techverse.vercel.app/sitemap.xml
